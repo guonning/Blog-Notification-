@@ -25,9 +25,9 @@ import sys
 import html as htmllib
 
 # ===== CONFIG =====
-RSS_URL = "https://defence.in/forums/news/index.rss"
+RSS_URL = "https://zhujiwiki.com/feed"
 STATE_FILE = "seen_items.json"
-SITE_BASE = "https://defence.in"
+SITE_BASE = "https://zhujiwiki.com"
 SEND_PHOTOS = True        # True to upload photos; False to send text-only
 MIN_SEND_DELAY_SEC = 3.0  # add jitter to avoid album grouping
 # ==================
